@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Flask instance / local DB
+instance/
+*.db
+
+# Env
+.env
+
+# Test / coverage
+.pytest_cache/
+.coverage

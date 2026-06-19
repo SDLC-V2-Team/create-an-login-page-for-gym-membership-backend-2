@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — FitZone Gym{% endblock %}
+{% block content %}
+<section class="card">
+    <h2>Welcome, {{ username }}!</h2>
+    <p>You are logged in to your gym membership portal.</p>
+    <a href="{{ url_for('auth.logout') }}" class="btn btn-secondary">Log Out</a>
+</section>
+{% endblock %}
